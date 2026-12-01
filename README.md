@@ -210,6 +210,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1114-print-in-order](https://github.com/aju390boy/Leetcode/tree/main/1114-print-in-order/) | Easy |
+| [1115-print-foobar-alternately](https://github.com/aju390boy/Leetcode/tree/main/1115-print-foobar-alternately/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
